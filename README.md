@@ -1,109 +1,86 @@
 <div align="center">
 
-# Hi, I'm Osman 👋
+# Hi, I'm Osman
 
-### Full-stack developer building AI-powered products, from the database to the UI
+### Full-stack developer. I build complete products with Java, TypeScript and Python, and add AI where it does a real job.
 
-I design and ship complete applications: typed APIs, relational data models, background workers and polished interfaces,
-with AI built in where it actually helps: retrieval, recommendations, code generation and scheduling.
+Final-year Computer Technology and Information Systems student at Bartın University (graduating June 2027).
+I completed Microsoft Turkey's AI Innovators Internship Program, where I built Lodestar.
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,tailwind,python,fastapi,postgres,mysql,redis,docker,firebase,flutter,vercel,git&perline=15" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=java,spring,ts,react,nextjs,nodejs,tailwind,python,fastapi,postgres,redis,docker,githubactions,flutter,git&perline=15" alt="Java, Spring, TypeScript, React, Next.js, Node.js, Tailwind CSS, Python, FastAPI, PostgreSQL, Redis, Docker, GitHub Actions, Flutter, Git" />
 
 </div>
 
----
-
-## ✨ Featured Projects
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 [Lodestar](https://github.com/osmanbuildsdev/Lodestar)
-**Chat with your codebase, fully offline.** Ask questions about a repository and get answers with `file:line` citations. The RAG pipeline is written from scratch: chunking, embeddings, retrieval and prompting all run locally.
+### [Hirelane](https://github.com/osmanbuildsdev/Hirelane)
+**A self-hosted job application tracker.** Save postings from any job site, move applications across a board from Saved to Offer, and let a Chrome extension fill application forms from your profile. AI is optional and can run locally with Ollama.
+
+<a href="https://github.com/osmanbuildsdev/Hirelane"><img src="https://raw.githubusercontent.com/osmanbuildsdev/Hirelane/main/docs/screenshots/board.png" alt="Hirelane board" width="100%"></a>
+
+`Java 21` `Spring Boot 4` `PostgreSQL` `React 19` `Chrome Extension` `Testcontainers`
+
+</td>
+<td width="50%" valign="top">
+
+### [HireHawk](https://github.com/osmanbuildsdev/HireHawk)
+**A local-AI browser extension for freelancers.** Scores Bionluk, Upwork and Freelancer.com projects against your profile, drafts a proposal with Ollama on your own computer and fills the form. It never presses Submit.
+
+<a href="https://github.com/osmanbuildsdev/HireHawk"><img src="https://raw.githubusercontent.com/osmanbuildsdev/HireHawk/main/docs/readme/screens/side-panel.png" alt="HireHawk side panel" width="100%"></a>
+
+`TypeScript` `React` `WXT (Manifest V3)` `Ollama` `Playwright` `Spring Boot`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Lodestar](https://github.com/osmanbuildsdev/Lodestar)
+**Chat with your codebase, fully offline.** Built during the Microsoft AI Innovators Internship. Answers cite `file:line`, and the RAG pipeline is written from scratch: tree-sitter chunking, hybrid vector + BM25 search and a local model on Foundry Local.
 
 <a href="https://github.com/osmanbuildsdev/Lodestar"><img src="https://raw.githubusercontent.com/osmanbuildsdev/Lodestar/main/docs/screenshots/chat-answer-light.png" alt="Lodestar" width="100%"></a>
 
-`Python` `FastAPI` `RAG` `tree-sitter` `Local LLM` `React`
+`Python` `FastAPI` `RAG` `tree-sitter` `React` `pytest`
 
 </td>
 <td width="50%" valign="top">
 
-### 📅 [ShiftMaster AI](https://github.com/osmanbuildsdev/shift-planning-application)
-**AI-assisted workforce scheduling.** A constraint-aware shift optimizer, a web dashboard for managers and an offline-first mobile app for employees, all running on one multi-tenant backend.
+### [ForgePilot](https://github.com/osmanbuildsdev/ForgePilot) · [Live](https://forgepilot-gold.vercel.app)
+**Project management for software teams.** Tasks, sprints, roadmaps and versioned docs, with GitHub activity linked to work items. The AI suggests next steps and shows its evidence; the team decides.
 
-<a href="https://github.com/osmanbuildsdev/shift-planning-application"><img src="https://raw.githubusercontent.com/osmanbuildsdev/shift-planning-application/main/docs/screenshots/dashboard.png" alt="ShiftMaster AI" width="100%"></a>
-
-`FastAPI` `PostgreSQL` `Next.js` `Flutter` `Docker`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛠️ [ForgePilot](https://github.com/osmanbuildsdev/forgepilot) · [Live ↗](https://forgepilot-gold.vercel.app)
-**AI-assisted project management for software teams.** Plan tasks, run sprints and link code activity to work items. The AI suggests next steps and shows its evidence; the team makes the final call.
-
-<a href="https://github.com/osmanbuildsdev/forgepilot"><img src="https://raw.githubusercontent.com/osmanbuildsdev/forgepilot/main/docs/screenshots/hero-dark.png" alt="ForgePilot" width="100%"></a>
+<a href="https://github.com/osmanbuildsdev/ForgePilot"><img src="https://raw.githubusercontent.com/osmanbuildsdev/ForgePilot/main/docs/screenshots/hero-dark.png" alt="ForgePilot" width="100%"></a>
 
 `Next.js` `PostgreSQL` `Drizzle` `BullMQ` `Redis` `Gemini`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎬 [Flick Sage](https://github.com/osmanbuildsdev/flicksage)
-**Movie discovery with family profiles.** Personal watchlists, favorites, trending analysis and AI-powered recommendations, built on the TMDB catalog with JWT authentication.
-
-<a href="https://github.com/osmanbuildsdev/flicksage"><img src="https://raw.githubusercontent.com/osmanbuildsdev/flicksage/main/docs/screenshots/04-homepage.png" alt="Flick Sage" width="100%"></a>
-
-`Next.js` `MUI` `PostgreSQL` `Drizzle` `TMDB API` `Gemini`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🪄 [Code Morph](https://github.com/osmanbuildsdev/codemorph)
-**Wireframe to React, in seconds.** Upload a sketch, describe the page and get a React + Tailwind component generated by AI, with a live in-browser preview and editor.
-
-<a href="https://github.com/osmanbuildsdev/codemorph"><img src="https://raw.githubusercontent.com/osmanbuildsdev/codemorph/main/docs/screenshots/dashboard.png" alt="Code Morph" width="100%"></a>
-
-`Next.js` `Firebase` `Neon Postgres` `Sandpack` `OpenRouter`
-
-</td>
-<td width="50%" valign="top">
-
-### 🖋️ [Poemica](https://github.com/osmanbuildsdev/poemica)
-**A social platform for poets and readers.** Publish poems, follow your favorite poets, organize collections and get AI-suggested cover images matched to each poem.
-
-<a href="https://github.com/osmanbuildsdev/poemica"><img src="https://raw.githubusercontent.com/osmanbuildsdev/poemica/main/docs/screenshots/feed.png" alt="Poemica" width="100%"></a>
-
-`Next.js` `NextAuth` `PostgreSQL` `Firebase Storage` `Vercel`
 
 </td>
 </tr>
 </table>
 
-## 🧩 More Work
+## More projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| 🔎 [**ProspectNest**](https://github.com/osmanbuildsdev/ProspectNest) | Evidence-based business prospecting: rule-based lead qualification, optional local AI analysis and Google Sheets sync, split into a web app, worker and local agent | TypeScript · PostgreSQL · Docker · Ollama |
-| 🌐 [**Network Optimization System**](https://github.com/osmanbuildsdev/network-systems-with-node) | Finds optimal routes across a 250-node network using Genetic Algorithms, Ant Colony Optimization and Q-Learning, with an interactive graph view | Next.js · FastAPI · NetworkX · Cytoscape.js |
-| 📜 [**LicenseFlow**](https://github.com/osmanbuildsdev/licance-flow-website) | Enterprise software license management on a clean N-tier architecture, with all data access through stored procedures | Next.js · TypeScript · MySQL |
+| [ShiftMaster AI](https://github.com/osmanbuildsdev/shift-planning-application) | Shift scheduling with a constraint-aware optimizer, a manager dashboard and an offline-first mobile app on one multi-tenant API | FastAPI · PostgreSQL · Celery · Next.js · Flutter |
+| [ProspectNest](https://github.com/osmanbuildsdev/ProspectNest) | Lead qualification with a rule engine that links every score point to its source, plus optional local AI | TypeScript · PostgreSQL · pg-boss · Ollama |
+| [CodeMorph](https://github.com/osmanbuildsdev/CodeMorph) | Turns a wireframe into a React + Tailwind component with a live in-browser preview | Next.js · Firebase · Sandpack |
+| [Flick Sage](https://github.com/osmanbuildsdev/FlickSage) | Movie discovery with family profiles, watchlists and AI recommendations | Next.js · PostgreSQL · TMDB API |
+| [Poemica](https://github.com/osmanbuildsdev/Poemica) | A social platform for poets and readers, with AI-suggested cover images | Next.js · NextAuth · PostgreSQL |
+| [Network Optimization](https://github.com/osmanbuildsdev/network-systems-with-node) | Routing across a 250-node network with Genetic Algorithms, Ant Colony Optimization and Q-Learning | Next.js · FastAPI · NetworkX |
 
-## 🧠 What I Bring
+## How I work
 
-- **End-to-end ownership:** schema design, APIs, auth, background jobs, UI and deployment
-- **Practical AI integration:** RAG pipelines, local and hosted LLMs, recommendation and optimization logic, always with evidence shown to the user
-- **Production habits:** type safety, migrations, multi-tenancy, Dockerized setups and clear documentation for every project
+- I own features end to end: schema, API, auth, background jobs, UI and deployment.
+- AI runs locally when it can, works only from the user's own data, and its output is checked before anyone sees it.
+- Projects ship with tests and CI: JUnit 5 and Testcontainers, pytest, Vitest and Playwright.
 
 <div align="center">
 
-<br>
-
-**Open to full-stack and AI engineering roles. Feel free to explore the repos above.**
+**Open to full-stack, backend and AI engineering roles.** · [LinkedIn](https://www.linkedin.com/in/osman-unutur/) · [osmanunutur4@gmail.com](mailto:osmanunutur4@gmail.com)
 
 </div>
