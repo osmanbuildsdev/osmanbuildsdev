@@ -19,10 +19,10 @@ I completed Microsoft Turkey's AI Innovators Internship Program, where I built L
 <tr>
 <td width="50%" valign="top">
 
-### [Hirelane](https://github.com/osmanbuildsdev/Hirelane)
+### [HirePerch](https://github.com/osmanbuildsdev/HirePerch)
 **A self-hosted job application tracker.** Save postings from any job site, move applications across a board from Saved to Offer, and let a Chrome extension fill application forms from your profile. AI is optional and can run locally with Ollama.
 
-<a href="https://github.com/osmanbuildsdev/Hirelane"><img src="https://raw.githubusercontent.com/osmanbuildsdev/Hirelane/main/docs/screenshots/board.png" alt="Hirelane board" width="100%"></a>
+<a href="https://github.com/osmanbuildsdev/HirePerch"><img src="https://raw.githubusercontent.com/osmanbuildsdev/HirePerch/main/docs/screenshots/board.png" alt="HirePerch board" width="100%"></a>
 
 `Java 21` `Spring Boot 4` `PostgreSQL` `React 19` `Chrome Extension` `Testcontainers`
 
